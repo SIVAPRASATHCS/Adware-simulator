@@ -207,15 +207,6 @@ If you encounter any issues or have questions:
 3. Verify Node.js version compatibility
 4. Review the project structure and file paths
 
-## 🔄 Updates
-
-Current Version: 1.0.0
-- ✅ Fixed 404 errors in simulation routes
-- ✅ Unified dark theme across all pages
-- ✅ Complete simulation and education modules
-- ✅ Responsive design implementation
-- ✅ Comprehensive documentation
-
 ---
 
 **⚠️ Educational Use Only**: This simulator is created solely for cybersecurity education and awareness. Use it responsibly to learn about threats and protection strategies.
