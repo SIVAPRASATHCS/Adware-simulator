@@ -7,6 +7,11 @@ An interactive educational platform designed to help users understand adware beh
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4.17-38B2AC?logo=tailwind-css)
 
+## 🌐 Live Demo
+<a href="https://adware-simulator.vercel.app/" target="_blank">🔗 Click here to try the Advanced Adware Simulator</a>
+
+---
+
 ## 🎯 Purpose
 
 This application serves as a **safe learning environment** for cybersecurity education, allowing users to:
