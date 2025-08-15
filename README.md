@@ -8,7 +8,9 @@ An interactive educational platform designed to help users understand adware beh
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4.17-38B2AC?logo=tailwind-css)
 
 ## 🌐 Live Demo
-<a href="https://adware-simulator.vercel.app/" target="_blank">🔗 Click here to try the Advanced Adware Simulator</a>
+<a href="https://adware-simulator.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen?style=for-the-badge" alt="Live Demo">
+</a>
 
 ---
 
